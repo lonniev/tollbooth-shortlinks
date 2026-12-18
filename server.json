@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.lonniev/tollbooth-shortlinks",
+  "name": "com.tollbooth-dpyc/tollbooth-shortlinks",
   "title": "Tollbooth Shortlinks",
   "description": "Ephemeral, human-friendly short URLs for Tollbooth DPYC™ services — a free Advocate",
   "websiteUrl": "https://cafe.tollbooth-dpyc.com/products/tollbooth-shortlinks",

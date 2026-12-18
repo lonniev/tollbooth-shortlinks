@@ -1,0 +1,1 @@
+- The Official MCP Registry name is `com.tollbooth-dpyc/tollbooth-shortlinks`. Publishing a tag now asks the fleet publisher, which holds the registry key.
